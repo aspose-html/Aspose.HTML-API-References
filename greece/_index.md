@@ -2,6 +2,9 @@
 title: Οικογένεια προϊόντων Aspose.HTML
 additionalTitle: Aspose API References
 type: docs
+layout: family
+family: html
+family_translated: [net]
 weight: 10
 description: "Αναπτύξτε εφαρμογή μετατροπέα, επεξεργασίας και προβολής HTML, PDF, Word, EPUB ή SVG με εύχρηστα API Aspose.HTML για πλατφόρμες που φιλοξενούνται μόνοι σας ή για πλατφόρμες cloud."
 url: /el/

@@ -2,6 +2,9 @@
 title: Famiglia di prodotti Aspose.HTML
 additionalTitle: Aspose Riferimenti API
 type: docs
+layout: family
+family: html
+family_translated: [net]
 weight: 10
 description: "Sviluppa applicazioni di conversione, elaborazione e visualizzazione HTML, PDF, Word, EPUB o SVG con API Aspose.HTML di facile utilizzo per piattaforme self-hosted o cloud."
 url: /it/
