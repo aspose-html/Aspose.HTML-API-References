@@ -2,6 +2,9 @@
 title: Aspose.HTML منتج عائلة
 additionalTitle: مراجع Aspose API
 type: docs
+layout: family
+family: html
+family_translated: [net]
 weight: 10
 description: "قم بتطوير تطبيق محول ومعالجة وعارض HTML أو PDF أو Word أو EPUB أو SVG باستخدام واجهات برمجة تطبيقات Aspose.HTML سهلة الاستخدام للأنظمة الأساسية المستضافة ذاتيًا أو السحابية."
 url: /ar/

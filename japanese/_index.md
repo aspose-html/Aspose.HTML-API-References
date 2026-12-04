@@ -2,6 +2,9 @@
 title: Aspose.HTML 製品ファミリー
 additionalTitle: Aspose API リファレンス
 type: docs
+layout: family
+family: html
+family_translated: [net]
 weight: 10
 description: "自己ホスト型またはクラウド プラットフォーム用の使いやすい Aspose.HTML API を使用して、HTML、PDF、Word、EPUB、または SVG コンバーター、処理、およびビューアー アプリケーションを開発します。"
 url: /ja/

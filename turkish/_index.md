@@ -2,6 +2,9 @@
 title: Aspose.HTML Ürün Ailesi
 additionalTitle: API Referanslarını Kabul Edin
 type: docs
+layout: family
+family: html
+family_translated: [net]
 weight: 10
 description: "Kendinden barındırılan veya bulut platformları için kullanımı kolay Aspose.HTML API'leri ile HTML, PDF, Word, EPUB veya SVG dönüştürücü, işleme ve görüntüleyici uygulaması geliştirin."
 url: /tr/

@@ -2,6 +2,9 @@
 title: Семейство продуктов Aspose.HTML
 additionalTitle: Ссылки на API Aspose
 type: docs
+layout: family
+family: html
+family_translated: [net]
 weight: 10
 description: "Разрабатывайте приложения для преобразования, обработки и просмотра HTML, PDF, Word, EPUB или SVG с помощью простых в использовании API-интерфейсов Aspose.HTML для собственных или облачных платформ."
 url: /ru/

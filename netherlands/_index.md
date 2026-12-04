@@ -2,6 +2,9 @@
 title: Aspose.HTML-productfamilie
 additionalTitle: Aspose API-referenties
 type: docs
+layout: family
+family: html
+family_translated: [net]
 weight: 10
 description: "Ontwikkel een HTML-, PDF-, Word-, EPUB- of SVG-conversie-, verwerkings- en viewertoepassing met gebruiksvriendelijke Aspose.HTML API's voor zelfgehoste of cloudplatforms."
 url: /nl/

@@ -2,6 +2,9 @@
 title: Aspose.HTML उत्पाद परिवार
 additionalTitle: Aspose एपीआई संदर्भ
 type: docs
+layout: family
+family: html
+family_translated: [net]
 weight: 10
 description: "HTML, PDF, Word, EPUB, या SVG कन्वर्टर, प्रोसेसिंग और व्यूअर एप्लिकेशन को उपयोग में आसान Aspose.HTML APIs के साथ स्वयं-होस्टेड या क्लाउड प्लेटफ़ॉर्म के लिए विकसित करें।"
 url: /hi/

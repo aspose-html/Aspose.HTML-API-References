@@ -2,6 +2,9 @@
 title: Keluarga Produk Aspose.HTML
 additionalTitle: Aspose Referensi API
 type: docs
+layout: family
+family: html
+family_translated: [net]
 weight: 10
 description: "Kembangkan aplikasi pengonversi, pemrosesan, dan penampil HTML, PDF, Word, EPUB, atau SVG dengan API Aspose.HTML yang mudah digunakan untuk platform yang dihosting sendiri atau cloud."
 url: /id/

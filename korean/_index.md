@@ -2,6 +2,9 @@
 title: Aspose.HTML 제품군
 additionalTitle: Aspose API 참조
 type: docs
+layout: family
+family: html
+family_translated: [net]
 weight: 10
 description: "자체 호스팅 또는 클라우드 플랫폼용 Aspose.HTML API를 사용하여 HTML, PDF, Word, EPUB 또는 SVG 변환기, 처리 및 뷰어 애플리케이션을 개발합니다."
 url: /ko/
