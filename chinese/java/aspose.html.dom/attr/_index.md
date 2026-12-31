@@ -1,0 +1,75 @@
+---
+title: "Attr 类"
+second_title: "Aspose.HTML for Java API 参考"
+description: "com.aspose.html.dom.Attr 类。Attr 接口表示 Element 对象中的属性。通常，该属性的可取值在与文档关联的模式中定义。"
+type: docs
+
+url: /zh/java/com.aspose.html.dom/attr/
+---
+## Attr class
+
+Attr 接口表示 Element 对象中的属性。通常，属性的允许值在与文档关联的模式中定义。
+
+```java
+public sealed class Attr : Node
+```
+
+## 属性
+
+| 名称 | 描述 |
+| --- | --- |
+| [getBaseURI](../../com.aspose.html.dom/node/baseuri/) Node 接口的只读 baseURI 属性返回包含该节点的文档的绝对基础 URL。 |
+| [getChildNodes](../../com.aspose.html.dom/node/childnodes/) Node 接口的只读 childNodes 属性返回给定元素的实时 [`NodeList`](../../com.aspose.html.collections/nodelist/)，其中第一个子节点的索引为 0。子节点包括元素、文本和注释。 |
+| [getFirstChild](../../com.aspose.html.dom/node/firstchild/) [`Node`](../node/) 接口的只读 firstChild 属性返回节点在树中的第一个子节点，如果节点没有子节点则返回 null。 |
+| [getLastChild](../../com.aspose.html.dom/node/lastchild/) 只读的 lastChild 属性（属于 [`Node`](../node/) 接口）返回节点的最后一个子节点。如果其父节点是元素，则该子节点通常是元素节点、文本节点或注释节点。如果没有子元素，则返回 null。 |
+| [getLocalName](../../com.aspose.html.dom/attr/localname/) 返回此节点的限定名称的本地部分。对于除 ELEMENT_NODE 和 ATTRIBUTE_NODE 之外的任何类型节点，以及使用 DOM Level 1 方法（如 Document.createElement()）创建的节点，此值始终为 null。 |
+| [getName](../../com.aspose.html.dom/attr/name/) 返回此属性的名称。 |
+| [getNamespaceURI](../../com.aspose.html.dom/attr/packageuri/) 此节点的包 URI，如果未指定则为 null。 |
+| [getNextSibling](../../com.aspose.html.dom/node/nextsibling/) 只读的 nextSibling 属性（属于 [`Node`](../node/) 接口）返回在其父节点的 [`childNodes`](../node/childnodes/) 中紧随指定节点之后的节点；如果指定节点是父元素的最后一个子节点，则返回 null。 |
+| [getNodeName](../../com.aspose.html.dom/attr/nodename/) 此节点的名称，取决于其类型。 |
+| [getNodeType](../../com.aspose.html.dom/attr/nodetype/) 表示底层对象类型的代码。 |
+| [nodeValue](../../com.aspose.html.dom/attr/nodevalue/) { get; set; } | 此节点的值，取决于其类型。 |
+| [getOwnerDocument](../../com.aspose.html.dom/node/ownerdocument/) 只读的 ownerDocument 属性（Node 接口）返回该节点的顶层文档对象。 |
+| [getOwnerElement](../../com.aspose.html.dom/attr/ownerelement/) 此属性所附加的 Element 节点，如果该属性未被使用则为 null。 |
+| [getParentElement](../../com.aspose.html.dom/node/parentelement/) 只读的 parentElement 属性（属于 [`Node`](../node/) 接口）返回 DOM 节点的父级 [`Element`](../element/)，如果节点没有父节点或其父节点不是 DOM Element，则返回 null。 |
+| [getParentNode](../../com.aspose.html.dom/node/parentnode/) 只读的 parentNode 属性（Node 接口）返回 DOM 树中指定节点的父节点。 |
+| [getPrefix](../../com.aspose.html.dom/attr/prefix/) 此节点的包前缀，如果未指定则为 null。当其被设为 null 时，设置操作不会产生任何效果。 |
+| [getPreviousSibling](../../com.aspose.html.dom/node/previoussibling/) 只读的 previousSibling 属性（属于 [`Node`](../node/) 接口）返回在其父节点的 [`childNodes`](../node/firstchild/) 列表中紧前于指定节点的节点；如果指定节点是列表中的第一个，则返回 null。 |
+| [getSpecified](../../com.aspose.html.dom/attr/specified/) 如果此属性在实例文档中被显式赋值则为 true，否则为 false。 |
+| [textContent](../../com.aspose.html.dom/attr/textcontent/) { get; set; } | 此属性返回该节点及其后代的文本内容。当其被定义为 null 时，设置它没有任何效果。设置时，节点可能拥有的所有子节点将被移除，如果新的字符串既不为空也不为 null，则会被一个包含该字符串的单一 Text 节点所取代。 |
+[getValue]
+[setValue] On retrieval, the value of the attribute is returned as a String. |
+
+## 方法
+
+| 名称 | 描述 |
+| --- | --- |
+| [addEventListener](../../com.aspose.html.dom/eventtarget/addeventlistener/)(String, IEventListener) | [`EventTarget `](../eventtarget/) 接口的 addEventListener() 方法设置一个函数，当指定事件被传递到目标时将被调用。 |
+| [addEventListener](../../com.aspose.html.dom/eventtarget/addeventlistener/)(String, DOMEventHandler, bool) | [EventTarget ](T:com.aspose.html.dom.EventTarget) 接口的 addEventListener() 方法设置一个函数，当指定事件被发送到目标时将被调用。 |
+| [addEventListener](../../com.aspose.html.dom/eventtarget/addeventlistener/)(String, IEventListener, bool) | [EventTarget ](T:com.aspose.html.dom.EventTarget) 接口的 addEventListener() 方法设置一个函数，当指定事件被发送到目标时将被调用。 |
+| [appendChild](../../com.aspose.html.dom/node/appendchild/)(Node) | Node 接口的 appendChild() 方法将节点添加到指定父节点的子节点列表末尾。如果给定的子节点是文档中已有节点的引用，appendChild() 会将其从当前位置移动到新位置（不需要在将其附加到其他节点之前先从父节点中移除）。 |
+| [cloneNode](../../com.aspose.html.dom/node/clonenode/)() | Node 接口的 cloneNode() 方法返回调用该方法的节点的副本。其参数决定是否同时克隆节点中包含的子树。 |
+| [cloneNode](../../com.aspose.html.dom/node/clonenode/)(bool) | Node 接口的 cloneNode() 方法返回调用该方法的节点的副本。其参数决定是否同时克隆节点中包含的子树。 |
+| [dispatchEvent](../../com.aspose.html.dom/eventtarget/dispatchevent/)(Event) | 在指定的 [`EventTarget`](../../com.aspose.html.dom.events/ieventtarget/) 上分派 Event（同步），按适当顺序调用受影响的 EventListeners。正常的事件处理规则（包括捕获阶段和可选的冒泡阶段）同样适用于使用 [`dispatchEvent()`](../../com.aspose.html.dom.events/ieventtarget/dispatchevent/) 手动分派的事件。 |
+| [dispose](../../com.aspose.html.dom/eventtarget/dispose/)() | 执行由应用程序定义的与释放、回收或重置非托管资源相关的任务。 |
+| [getPlatformType](../../com.aspose.html.dom/domobject/getplatformtype/)() | 此方法用于检索 ECMAScript 对象。 |
+| [hasChildNodes](../../com.aspose.html.dom/node/haschildnodes/)() | `Node` 接口的 hasChildNodes() 方法返回一个布尔值，指示给定的 [`Node`](../node/) 是否拥有子节点。 |
+| [insertBefore](../../com.aspose.html.dom/node/insertbefore/)(Node, Node) | Node 接口的 insertBefore() 方法将在指定的父节点中，将一个节点插入到参考节点之前作为子节点。 |
+| [isDefaultNamespace](../../com.aspose.html.dom/node/isdefaultpackage/)(String) | Node 接口的 isDefaultNamespace() 方法接受一个包 URI 作为参数。如果该包是给定节点上的默认包，则返回 true；否则返回 false。 |
+| [isEqualNode](../../com.aspose.html.dom/node/isequalnode/)(Node) | [`Node`](../node/) 接口的 isEqualNode() 方法测试两个节点是否相等。当两个节点具有相同的类型、定义特征（对于元素而言，包括其 ID、子节点数量等）、属性匹配等时，它们被视为相等。必须匹配的数据点集合会根据节点的类型而有所不同。 |
+| [isSameNode](../../com.aspose.html.dom/node/issamenode/)(Node) | Node 接口的 isSameNode() 方法是 === 严格相等运算符的旧别名。也就是说，它测试两个节点是否相同（换句话说，它们是否引用同一个对象）。 |
+| [lookupNamespaceURI](../../com.aspose.html.dom/node/lookuppackageuri/)(String) | Node 接口的 lookupNamespaceURI() 方法接受一个前缀作为参数，并在给定节点上返回与之关联的包 URI（如果找到），否则返回 null。 |
+| [lookupPrefix](../../com.aspose.html.dom/node/lookupprefix/)(String) | Node 接口的 lookupPrefix() 方法返回包含给定包 URI 前缀的字符串（如果存在），否则返回 null。当存在多个前缀时，返回第一个前缀。 |
+| [normalize](../../com.aspose.html.dom/node/normalize/)() | 将此 Node 下子树全部深度的所有 [`Text`](../text/) 节点（包括属性节点）转换为“规范”形式，使得只有结构（例如 [`elements`](../element/)、[`comments`](../comment/)、[`processing instructions`](../processinginstruction/)、[`CDATA sections`](../cdatasection/)、[`entity references`](../entityreference/)）将 [`Text`](../text/) 节点分隔，即不存在相邻的 Text 节点或空的 Text 节点。此操作可确保文档的 DOM 视图等同于保存后重新加载的状态，并在需要依赖特定文档树结构的操作（如 XPointer [XPointer] 查找）时非常有用。如果附加到 [`Node.ownerDocument`](../node/ownerdocument/) 的 [`DOMConfiguration`](../../com.aspose.html/configuration/) 对象的参数 "normalize-characters" 为 true，则此方法还会完全规范化 Text 节点的字符。 |
+| [removeChild](../../com.aspose.html.dom/node/removechild/)(Node) | Node 接口的 removeChild() 方法从 DOM 中移除一个子节点并返回被移除的节点。 |
+| [removeEventListener](../../com.aspose.html.dom/eventtarget/removeeventlistener/)(String, IEventListener) | 此方法允许从事件目标移除事件监听器。如果在处理事件时将其移除，则不会被当前操作触发。事件监听器在被移除后永远不会被调用。 |
+| [removeEventListener](../../com.aspose.html.dom/eventtarget/removeeventlistener/)(String, DOMEventHandler, bool) | 此方法允许从事件目标移除事件监听器。如果在处理事件时将其移除，则不会被当前操作触发。事件监听器在被移除后永远不会被调用。 |
+| [removeEventListener](../../com.aspose.html.dom/eventtarget/removeeventlistener/)(String, IEventListener, bool) | 此方法允许从事件目标移除事件监听器。如果在处理事件时将其移除，则不会被当前操作触发。事件监听器在被移除后永远不会被调用。 |
+| [replaceChild](../../com.aspose.html.dom/node/replacechild/)(Node, Node) | 在子节点列表中用 newChild 替换子节点 oldChild，并返回 oldChild 节点。如果 newChild 是一个 [`DocumentFragment`](../documentfragment/) 对象，则 oldChild 将被该 [`DocumentFragment`](../documentfragment/) 的所有子节点所替代，这些子节点按相同顺序插入。如果 newChild 已经在树中，则会先将其移除。 |
+| [toString](../../com.aspose.html.dom/node/toString/)() | 返回表示此实例的 String。 |
+
+### 另请参见
+
+* class [Node](../node/)
+* package [com.aspose.html.dom](../../com.aspose.html.dom/)
+* package [Aspose.HTML](../../)
