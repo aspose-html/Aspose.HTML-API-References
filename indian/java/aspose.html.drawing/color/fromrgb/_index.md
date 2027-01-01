@@ -1,0 +1,83 @@
+---
+title: "Color.FromRgb"
+second_title: "Aspose.HTML for Java API संदर्भ"
+description: "Color विधि। अनुरोधित लाल, हरे, नीले मानों के साथ एक नया Color लौटाता है। सभी रंग घटकों को 0-255 की सीमा में होना चाहिए।"
+type: docs
+
+url: /hi/java/com.aspose.html.drawing/color/fromrgb/
+---
+## FromRgb(byte, byte, byte) {#fromrgb}
+
+अनुरोधित ged, green, blue मानों के साथ एक नया Color लौटाता है। सभी रंग घटकों को 0-255 की सीमा में होना चाहिए।
+
+```java
+public static Color FromRgb(byte red, byte green, byte blue)
+```
+
+| पैरामीटर | टाइप | विवरण |
+| --- | --- | --- |
+| लाल | बाइट | एक बाइट जो रंग के लाल घटक का प्रतिनिधित्व करता है। |
+| हरा | बाइट | एक बाइट जो रंग के हरे घटक का प्रतिनिधित्व करता है। |
+| नीला | बाइट | एक बाइट जो रंग के नीले घटक का प्रतिनिधित्व करता है। |
+
+### रिटर्न वैल्यू
+
+[`Color`](../) क्लास की एक नई इंस्टेंस
+
+### संबंधित देखें
+
+* class [Color](../)
+* package [com.aspose.html.drawing](../../../com.aspose.html.drawing/)
+* package [Aspose.HTML](../../../)
+
+---
+
+## FromRgb(int, int, int) {#fromrgb_1}
+
+अनुरोधित ged, green, blue मानों के साथ एक नया Color लौटाता है। सभी रंग घटकों को 0-255 की सीमा में होना चाहिए।
+
+```java
+public static Color FromRgb(int red, int green, int blue)
+```
+
+| पैरामीटर | टाइप | विवरण |
+| --- | --- | --- |
+| लाल | Int32 | एक int जो रंग के लाल घटक का प्रतिनिधित्व करता है। |
+| हरा | Int32 | एक int जो रंग के हरे घटक का प्रतिनिधित्व करता है। |
+| नीला | Int32 | एक int जो रंग के नीले घटक का प्रतिनिधित्व करता है। |
+
+### रिटर्न वैल्यू
+
+[`Color`](../) क्लास की एक नई इंस्टेंस
+
+### संबंधित देखें
+
+* class [Color](../)
+* package [com.aspose.html.drawing](../../../com.aspose.html.drawing/)
+* package [Aspose.HTML](../../../)
+
+---
+
+## FromRgb(float, float, float) {#fromrgb_2}
+
+अनुरोधित ged, green, blue मानों के साथ एक नया Color लौटाता है। सभी रंग घटकों को 0-1 की सीमा में होना चाहिए।
+
+```java
+public static Color FromRgb(float red, float green, float blue)
+```
+
+| पैरामीटर | टाइप | विवरण |
+| --- | --- | --- |
+| लाल | Single | एक float जो रंग के लाल घटक का प्रतिनिधित्व करता है। |
+| हरा | Single | एक float जो रंग के हरे घटक का प्रतिनिधित्व करता है। |
+| नीला | Single | एक float जो रंग के नीले घटक का प्रतिनिधित्व करता है। |
+
+### रिटर्न वैल्यू
+
+[`Color`](../) क्लास की एक नई इंस्टेंस
+
+### संबंधित देखें
+
+* class [Color](../)
+* package [com.aspose.html.drawing](../../../com.aspose.html.drawing/)
+* package [Aspose.HTML](../../../)
