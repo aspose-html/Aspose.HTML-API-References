@@ -1,0 +1,25 @@
+---
+title: "ValidationBuilder.UseGeneral"
+second_title: "Aspose.HTML for Java API संदर्भ"
+description: "ValidationBuilder मेथड। एक मेथड जो नियमों के सेट में General तकनीकों को शामिल करता है।"
+type: docs
+
+url: /hi/java/com.aspose.html.accessibility/validationbuilder/usegeneral/
+---
+## ValidationBuilder.UseGeneral method
+
+एक मेथड जो नियमों के सेट में General तकनीकों को शामिल करता है।
+
+```java
+public ValidationBuilder UseGeneral()
+```
+
+### रिटर्न वैल्यू
+
+तकनीक प्रकार सेट करें और सेटिंग्स में init करें।
+
+### संबंधित देखें
+
+* class [ValidationBuilder](../)
+* package [com.aspose.html.accessibility](../../../com.aspose.html.accessibility/)
+* package [Aspose.HTML](../../../)

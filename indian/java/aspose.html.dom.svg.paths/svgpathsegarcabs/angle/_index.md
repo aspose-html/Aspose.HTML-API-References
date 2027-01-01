@@ -1,0 +1,31 @@
+---
+title: "SVGPathSegArcAbs.Angle"
+second_title: "Aspose.HTML for Java API संदर्भ"
+description: "SVGPathSegArcAbs प्रॉपर्टी। उपयोगकर्ता निर्देशांक प्रणाली के x‑अक्ष के सापेक्ष एलिप्स के x‑अक्ष का घूर्णन कोण डिग्री में"
+type: docs
+
+url: /hi/java/com.aspose.html.dom.svg.paths/svgpathsegarcabs/angle/
+---
+## SVGPathSegArcAbs.Angle property
+
+एलिप्स के x-अक्ष का घूर्णन कोण डिग्री में, उपयोगकर्ता निर्देशांक प्रणाली के x-अक्ष के सापेक्ष।
+
+```java
+public float Angle { get; set; }
+```
+
+### Property Value
+
+घूर्णन कोण
+
+### अपवाद
+
+| अपवाद | शर्त |
+| --- | --- |
+| [dOMException](../../../com.aspose.html.dom/domexception/) | कोड [`NO_MODIFICATION_ALLOWED_ERR`](../../../com.aspose.html.dom/domexception/no_modification_allowed_err/). केवल-रीड विशेषता के मान को बदलने के प्रयास पर उत्पन्न होता है। |
+
+### संबंधित देखें
+
+* class [SVGPathSegArcAbs](../)
+* package [com.aspose.html.dom.svg.paths](../../../com.aspose.html.dom.svg.paths/)
+* package [Aspose.HTML](../../../)

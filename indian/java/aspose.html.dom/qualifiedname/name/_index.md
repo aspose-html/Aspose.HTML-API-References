@@ -1,0 +1,21 @@
+---
+title: "QualifiedName.Name"
+second_title: "Aspose.HTML for Java API संदर्भ"
+description: "QualifiedName प्रॉपर्टी। एक String प्रतिनिधित्व योग्य नाम प्राप्त करता है"
+type: docs
+
+url: /hi/java/com.aspose.html.dom/qualifiedname/name/
+---
+## QualifiedName.Name property
+
+एक String प्रतिनिधित्व योग्य नाम प्राप्त करता है।
+
+```java
+public String Name { get; }
+```
+
+### संबंधित देखें
+
+* class [QualifiedName](../)
+* package [com.aspose.html.dom](../../../com.aspose.html.dom/)
+* package [Aspose.HTML](../../../)

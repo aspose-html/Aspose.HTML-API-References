@@ -1,0 +1,26 @@
+---
+title: "SVGFESpotLightElement.X"
+second_title: "Aspose.HTML for Java API संदर्भ"
+description: "SVGFESpotLightElement प्रॉपर्टी। दिए गए feSpotLight तत्व पर x विशेषता के अनुरूप है।"
+type: docs
+
+url: /hi/java/com.aspose.html.dom.svg.filters/svgfespotlightelement/x/
+---
+## SVGFESpotLightElement.X property
+
+‘x’ विशेषता के अनुरूप है दिए गए ‘feSpotLight’ तत्व पर।
+
+```java
+public SVGAnimatedNumber X { get; }
+```
+
+### Property Value
+
+दिए गए ‘feSpotLight’ तत्व की ‘x’ विशेषता।
+
+### संबंधित देखें
+
+* class [SVGAnimatedNumber](../../../com.aspose.html.dom.svg.datatypes/svganimatednumber/)
+* class [SVGFESpotLightElement](../)
+* package [com.aspose.html.dom.svg.filters](../../../com.aspose.html.dom.svg.filters/)
+* package [Aspose.HTML](../../../)
