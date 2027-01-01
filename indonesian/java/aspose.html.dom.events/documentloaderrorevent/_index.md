@@ -1,0 +1,50 @@
+---
+title: "Kelas DocumentLoadErrorEvent"
+second_title: "Referensi API Aspose.HTML untuk Java"
+description: "kelas com.aspose.html.dom.events.DocumentLoadErrorEvent. DocumentLoadErrorEvent terjadi ketika sumber daya yang diminta tidak tersedia"
+type: docs
+
+url: /id/java/com.aspose.html.dom.events/documentloaderrorevent/
+---
+## DocumentLoadErrorEvent class
+
+DocumentLoadErrorEvent terjadi ketika sumber daya yang diminta tidak tersedia.
+
+```java
+public class DocumentLoadErrorEvent : ErrorEvent
+```
+
+## Properti
+
+| Nama | Deskripsi |
+| --- | --- |
+| [getBubbles](../../com.aspose.html.dom.events/event/bubbles/) Digunakan untuk menunjukkan apakah suatu peristiwa adalah peristiwa bubbling atau tidak. Jika peristiwa dapat bubbling, nilai adalah true, jika tidak nilai adalah false. |
+| [getCancelable](../../com.aspose.html.dom.events/event/cancelable/) Digunakan untuk menunjukkan apakah suatu peristiwa dapat mencegah aksi defaultnya. Jika aksi default dapat dicegah, nilai adalah true, jika tidak nilai adalah false. |
+| [getColNo](../../com.aspose.html.dom.events/errorevent/colno/) Atribut colno harus mengembalikan nilai yang diinisialisasi. Ketika objek dibuat, atribut ini harus diinisialisasi ke nol. Ini mewakili nomor kolom tempat kesalahan terjadi dalam skrip. |
+| [getCurrentTarget](../../com.aspose.html.dom.events/event/currenttarget/) Digunakan untuk menunjukkan [`IEventTarget`](../ieventtarget/) yang [`IEventListener`](../ieventlistener/)nya sedang diproses. Ini sangat berguna selama proses capturing dan bubbling. |
+| [getDefaultPrevented](../../com.aspose.html.dom.events/event/defaultprevented/) Mengembalikan true jika preventDefault() dipanggil sementara nilai atribut cancelable adalah true, dan false jika tidak. |
+| [getError](../../com.aspose.html.dom.events/errorevent/error/) Atribut error harus mengembalikan nilai yang diinisialisasi. Ketika objek dibuat, atribut ini harus diinisialisasi ke null. Bila sesuai, ia diatur ke objek yang mewakili kesalahan (misalnya objek pengecualian dalam kasus DOM exception yang tidak tertangkap). |
+| [getEventPhase](../../com.aspose.html.dom.events/event/eventphase/) Digunakan untuk menunjukkan fase alur peristiwa yang sedang dievaluasi. |
+| [getFileName](../../com.aspose.html.dom.events/errorevent/filename/) Atribut filename harus mengembalikan nilai yang diinisialisasi. Ketika objek dibuat, atribut ini harus diinisialisasi ke String kosong. Ini mewakili URL absolut skrip tempat kesalahan awal terjadi. |
+| [getIsTrusted](../../com.aspose.html.dom.events/event/istrusted/) Atribut isTrusted harus mengembalikan nilai yang diinisialisasi. Ketika peristiwa dibuat, atribut ini harus diinisialisasi ke false. |
+| [getLineNo](../../com.aspose.html.dom.events/errorevent/lineno/) Atribut lineno harus mengembalikan nilai yang telah diinisialisasi. Saat objek dibuat, atribut ini harus diinisialisasi ke nol. Ini mewakili nomor baris tempat kesalahan terjadi dalam skrip. |
+| [getMessage](../../com.aspose.html.dom.events/errorevent/message/) Atribut message harus mengembalikan nilai yang telah diinisialisasi. Saat objek dibuat, atribut ini harus diinisialisasi ke String kosong. Ini mewakili pesan kesalahan. |
+| [getTarget](../../com.aspose.html.dom.events/event/target/) Digunakan untuk menunjukkan [`IEventTarget`](../ieventtarget/) ke mana peristiwa awalnya dikirim. |
+| [getTimeStamp](../../com.aspose.html.dom.events/event/timestamp/) Digunakan untuk menentukan waktu (dalam milidetik relatif terhadap epoch) saat peristiwa dibuat. Karena beberapa sistem mungkin tidak menyediakan informasi ini, nilai timeStamp mungkin tidak tersedia untuk semua peristiwa. Jika tidak tersedia, nilai 0 akan dikembalikan. Contoh waktu epoch adalah waktu saat sistem dimulai atau 0:0:0 UTC 1 Januari 1970. |
+| [getType](../../com.aspose.html.dom.events/event/type/) Nama peristiwa (tidak sensitif huruf). Nama harus berupa nama XML. |
+
+## Metode
+
+| Nama | Deskripsi |
+| --- | --- |
+| [getPlatformType](../../com.aspose.html.dom/domobject/getplatformtype/)() | Metode ini digunakan untuk mengambil objek ECMAScript. |
+| [initEvent](../../com.aspose.html.dom.events/event/initevent/)(String, bool, bool) | Metode [`InitEvent`](../event/initevent/) digunakan untuk menginisialisasi nilai sebuah [`Event`](../event/) yang dibuat melalui antarmuka [`IDocumentEvent`](../idocumentevent/). |
+| [preventDefault](../../com.aspose.html.dom.events/event/preventdefault/)() | Jika sebuah peristiwa dapat dibatalkan, metode [`PreventDefault`](../event/preventdefault/) digunakan untuk menandakan bahwa peristiwa tersebut harus dibatalkan, artinya tindakan default apa pun yang biasanya dilakukan oleh implementasi sebagai hasil peristiwa tidak akan terjadi. |
+| [stopImmediatePropagation](../../com.aspose.html.dom.events/event/stopimmediatepropagation/)() | Memanggil metode ini mencegah peristiwa mencapai pendengar peristiwa yang terdaftar setelah yang saat ini dan ketika dikirim dalam sebuah pohon juga mencegah peristiwa mencapai objek lain. |
+| [stopPropagation](../../com.aspose.html.dom.events/event/stoppropagation/)() | Metode [`StopPropagation`](../event/stoppropagation/) digunakan untuk mencegah propagasi lebih lanjut dari sebuah peristiwa selama alur peristiwa. |
+
+### Lihat Juga
+
+* class [ErrorEvent](../errorevent/)
+* package [com.aspose.html.dom.events](../../com.aspose.html.dom.events/)
+* package [Aspose.HTML](../../)
