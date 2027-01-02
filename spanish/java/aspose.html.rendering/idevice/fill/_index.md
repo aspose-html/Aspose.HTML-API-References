@@ -1,0 +1,26 @@
+---
+title: "IDevice.Fill"
+second_title: "Referencia de la API de Aspose.HTML para Java"
+description: "Método IDevice. Rellena toda la región delimitada por la ruta actual. Si la ruta consta de varios subtrazos desconectados, rellena el interior de todos los subtrazos considerados en conjunto. Este método termina la ruta actual"
+type: docs
+
+url: /es/java/com.aspose.html.rendering/idevice/fill/
+---
+## IDevice.Fill method
+
+Rellena toda la región delimitada por la ruta actual. Si la ruta consta de varias subrutas desconectadas, rellena el interior de todas las subrutas, consideradas en conjunto. Este método termina la ruta actual.
+
+```java
+public void Fill(FillRule rule)
+```
+
+| Parámetro | Tipo | Descripción |
+| --- | --- | --- |
+| regla | FillRule | Regla de relleno especifica cómo se rellena el interior de una ruta cerrada |
+
+### Ver también
+
+* enum [FillRule](../../fillrule/)
+* interface [IDevice](../)
+* package [com.aspose.html.rendering](../../../com.aspose.html.rendering/)
+* package [Aspose.HTML](../../../)
