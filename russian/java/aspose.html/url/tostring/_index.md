@@ -1,0 +1,25 @@
+---
+title: "Url.ToString"
+second_title: "Пакет com.aspose.html.toolkit.markdown.syntax.parser содержит объекты и методы, позволяющие разбирать markdown‑документ"
+description: "Метод Url. Возвращает строку, представляющую этот экземпляр"
+type: docs
+
+url: /ru/java/com.aspose.html/url/toString/
+---
+## Url.ToString method
+
+Возвращает String, представляющий этот экземпляр.
+
+```java
+public String ToString()
+```
+
+### Возвращаемое значение
+
+Строка, представляющая этот экземпляр.
+
+### См. также
+
+* class [Url](../)
+* package [com.aspose.html](../../../com.aspose.html/)
+* package [Aspose.HTML](../../../)
