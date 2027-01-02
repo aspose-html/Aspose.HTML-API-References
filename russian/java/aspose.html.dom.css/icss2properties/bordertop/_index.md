@@ -1,0 +1,25 @@
+---
+title: "ICSS2Properties.BorderTop"
+second_title: "Пакет com.aspose.html.toolkit.markdown.syntax.parser содержит объекты и методы, позволяющие разбирать markdown‑документ"
+description: "Свойство ICSS2Properties. Это сокращённое свойство для установки ширины, стиля и цвета границы сверху, справа, снизу и слева у блока"
+type: docs
+
+url: /ru/java/com.aspose.html.dom.css/icss2properties/bordertop/
+---
+## ICSS2Properties.BorderTop property
+
+Это сокращённое свойство для установки ширины, стиля и цвета границы сверху, справа, снизу и слева у блока.
+
+```java
+public String BorderTop { get; set; }
+```
+
+### Возвращаемое значение
+
+свойство border-top
+
+### См. также
+
+* interface [ICSS2Properties](../)
+* package [com.aspose.html.dom.css](../../../com.aspose.html.dom.css/)
+* package [Aspose.HTML](../../../)
